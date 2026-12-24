@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Homepage -->
+  <url>
+    <loc>https://akumatopup.com/</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Game Top Up Pages -->
+  <url>
+    <loc>https://akumatopup.com/games/free-fire</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://akumatopup.com/games/mobile-legends</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://akumatopup.com/games/pubg-mobile</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Mystery Box / Lucky Wheel Spin Page -->
+  <url>
+    <loc>https://akumatopup.com/spin</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Information & Help Pages -->
+  <url>
+    <loc>https://akumatopup.com/faq</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://akumatopup.com/blog</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://akumatopup.com/Terms-of-service</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://akumatopup.com/privacy-policy</loc>
+    <lastmod>2026-09-15T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
